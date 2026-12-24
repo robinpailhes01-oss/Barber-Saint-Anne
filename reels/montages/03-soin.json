@@ -1,0 +1,80 @@
+{
+ "titre": "Le soin",
+ "plans": [
+  {
+   "src": "PLANS_OCTOBRE_26/FORMAT_9_16/DJI_20260916160838_0466_D.MP4",
+   "in": 9.0,
+   "dur": 2.5,
+   "vol": 0.5
+  },
+  {
+   "src": "PLANS_OCTOBRE_26/FORMAT_9_16/DJI_20260916151409_0409_D.MP4",
+   "in": 3.5,
+   "dur": 2.0,
+   "vol": 0.5
+  },
+  {
+   "src": "PLANS_OCTOBRE_26/FORMAT_9_16/DJI_20260916151431_0410_D.MP4",
+   "in": 2.0,
+   "dur": 2.0,
+   "vol": 0.5
+  },
+  {
+   "src": "PLANS_OCTOBRE_26/FORMAT_9_16/DJI_20260916160902_0467_D.MP4",
+   "in": 5.0,
+   "dur": 2.0,
+   "vol": 0.5
+  },
+  {
+   "src": "PLANS_OCTOBRE_26/FORMAT_9_16/DJI_20260916154814_0449_D.MP4",
+   "in": 3.5,
+   "dur": 2.0,
+   "vol": 0.5
+  },
+  {
+   "src": "PLANS_OCTOBRE_26/FORMAT_9_16/DJI_20260916164040_0512_D.MP4",
+   "in": 18.5,
+   "dur": 2.0,
+   "vol": 0.5
+  },
+  {
+   "src": "PLANS_OCTOBRE_26/FORMAT_9_16/DJI_20260916164151_0514_D.MP4",
+   "in": 8.5,
+   "dur": 2.0,
+   "vol": 0.5
+  },
+  {
+   "src": "PLANS_OCTOBRE_26/FORMAT_9_16/DJI_20260916164300_0516_D.MP4",
+   "in": 3.0,
+   "dur": 2.0,
+   "vol": 0.5
+  },
+  {
+   "src": "PLANS_OCTOBRE_26/FORMAT_9_16/DJI_20260916155840_0458_D.MP4",
+   "in": 18.5,
+   "dur": 3.5,
+   "vol": 0.5
+  }
+ ],
+ "fin": {
+  "dur": 2.5
+ },
+ "texts": [
+  {
+   "id": "titre",
+   "title": "Un vrai moment\nde soin",
+   "de": 0.2,
+   "a": 2.4
+  },
+  {
+   "id": "fin",
+   "title": "Votre moment vous attend",
+   "sub": "Lien Planity en bio",
+   "logo": true,
+   "y": 980,
+   "size": 50,
+   "de": 17.2,
+   "a": 0
+  }
+ ]
+}

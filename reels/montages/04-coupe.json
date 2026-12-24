@@ -1,0 +1,81 @@
+{
+ "titre": "La coupe, le geste",
+ "plans": [
+  {
+   "src": "PLANS_SALON/23-12/IMG_0086.MOV",
+   "in": 3.5,
+   "dur": 2.0,
+   "vol": 0.6
+  },
+  {
+   "src": "PLANS_SALON/23-12/IMG_0102.MOV",
+   "in": 2.0,
+   "dur": 1.5,
+   "vol": 0.6
+  },
+  {
+   "src": "PLANS_SALON/23-12/IMG_0110.MOV",
+   "in": 2.0,
+   "dur": 2.0,
+   "vol": 0.6
+  },
+  {
+   "src": "PLANS_SALON/23-12/IMG_0115.MOV",
+   "in": 0.5,
+   "dur": 1.5,
+   "vol": 0.6
+  },
+  {
+   "src": "PLANS_SALON/23-12/IMG_0123.MOV",
+   "in": 0.3,
+   "dur": 1.5,
+   "vol": 0.6
+  },
+  {
+   "src": "PLANS_SALON/23-12/IMG_0117.MOV",
+   "in": 7.0,
+   "dur": 2.0,
+   "vol": 0.6
+  },
+  {
+   "src": "PLANS_SALON/23-12/IMG_0146.MOV",
+   "in": 0.4,
+   "dur": 2.5,
+   "vol": 0.6
+  },
+  {
+   "src": "PLANS_SALON/23-12/IMG_0111.MOV",
+   "in": 2.0,
+   "dur": 2.0,
+   "vol": 0.6
+  },
+  {
+   "src": "PLANS_SALON/23-12/IMG_0148.MOV",
+   "in": 1.5,
+   "dur": 3.5,
+   "vol": 0.6
+  }
+ ],
+ "fin": {
+  "dur": 2.5
+ },
+ "texts": [
+  {
+   "id": "titre",
+   "title": "Style et précision",
+   "de": 0.2,
+   "a": 1.9,
+   "y": 1060
+  },
+  {
+   "id": "fin",
+   "title": "Réservez votre créneau",
+   "sub": "Lien Planity en bio",
+   "logo": true,
+   "y": 980,
+   "size": 50,
+   "de": 16.2,
+   "a": 0
+  }
+ ]
+}

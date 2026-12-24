@@ -1,0 +1,49 @@
+{
+ "titre": "Avant / après",
+ "plans": [
+  {
+   "src": "AVANT_APR_S/Client_1/IMG_0138.MOV",
+   "in": 0.0,
+   "dur": 2.2
+  },
+  {
+   "src": "AVANT_APR_S/Client_1/IMG_0139.MOV",
+   "in": 0.3,
+   "dur": 3.0
+  },
+  {
+   "src": "AVANT_APR_S/Client_1/IMG_0139.MOV",
+   "in": 5.4,
+   "dur": 4.0
+  }
+ ],
+ "fin": {
+  "dur": 2.4
+ },
+ "texts": [
+  {
+   "id": "avant",
+   "title": "Avant",
+   "size": 92,
+   "de": 0.15,
+   "a": 2.1
+  },
+  {
+   "id": "apres",
+   "title": "Après",
+   "size": 92,
+   "de": 2.3,
+   "a": 4.9
+  },
+  {
+   "id": "fin",
+   "title": "Réservez votre créneau",
+   "sub": "Lien Planity en bio",
+   "logo": true,
+   "y": 980,
+   "size": 50,
+   "de": 7.1,
+   "a": 0
+  }
+ ]
+}

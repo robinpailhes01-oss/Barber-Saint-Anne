@@ -1,0 +1,87 @@
+{
+ "titre": "L'ambiance du salon",
+ "plans": [
+  {
+   "src": "PLANS_OCTOBRE_26/FORMAT_9_16/DJI_20260916141615_0338_D.MP4",
+   "in": 1.6,
+   "dur": 2.5,
+   "vol": 0.5
+  },
+  {
+   "src": "PLANS_OCTOBRE_26/FORMAT_9_16/DJI_20260916141303_0333_D.MP4",
+   "in": 0.3,
+   "dur": 1.5,
+   "vol": 0.5
+  },
+  {
+   "src": "PLANS_OCTOBRE_26/FORMAT_9_16/DJI_20260916140955_0324_D.MP4",
+   "in": 0.5,
+   "dur": 1.5,
+   "vol": 0.5
+  },
+  {
+   "src": "PLANS_OCTOBRE_26/FORMAT_9_16/DJI_20260916145321_0387_D.MP4",
+   "in": 0.5,
+   "dur": 1.5,
+   "vol": 0.5
+  },
+  {
+   "src": "PLANS_OCTOBRE_26/FORMAT_9_16/DJI_20260916144344_0380_D.MP4",
+   "in": 0.2,
+   "dur": 1.5,
+   "vol": 0.5
+  },
+  {
+   "src": "PLANS_OCTOBRE_26/FORMAT_9_16/DJI_20260916164551_0520_D.MP4",
+   "in": 3.0,
+   "dur": 1.5,
+   "vol": 0.5
+  },
+  {
+   "src": "PLANS_OCTOBRE_26/FORMAT_9_16/DJI_20260916141220_0331_D.MP4",
+   "in": 0.3,
+   "dur": 1.5,
+   "vol": 0.5
+  },
+  {
+   "src": "PLANS_OCTOBRE_26/FORMAT_9_16/DJI_20260916141052_0327_D.MP4",
+   "in": 2.0,
+   "dur": 1.5,
+   "vol": 0.5
+  },
+  {
+   "src": "PLANS_OCTOBRE_26/FORMAT_9_16/DJI_20260916141615_0338_D.MP4",
+   "in": 6.5,
+   "dur": 2.0,
+   "vol": 0.5
+  },
+  {
+   "src": "PLANS_OCTOBRE_26/FORMAT_9_16/DJI_20260916141446_0336_D.MP4",
+   "in": 0.5,
+   "dur": 3.0,
+   "vol": 0.5
+  }
+ ],
+ "fin": {
+  "dur": 2.5
+ },
+ "texts": [
+  {
+   "id": "titre",
+   "title": "Ici, on prend\nle temps",
+   "de": 0.2,
+   "a": 2.4,
+   "y": 1560
+  },
+  {
+   "id": "fin",
+   "title": "Réservez votre moment",
+   "sub": "Lien Planity en bio",
+   "logo": true,
+   "y": 980,
+   "size": 50,
+   "de": 15.7,
+   "a": 0
+  }
+ ]
+}
