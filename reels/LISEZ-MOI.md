@@ -1,6 +1,6 @@
 # Réels Instagram — essais de montage
 
-Quatre essais montés le 24 décembre 2026, un cinquième le 26, à partir du dossier Drive « À MONTER » du salon
+Quatre essais montés le 24 décembre 2026, trois autres le 26, à partir du dossier Drive « À MONTER » du salon
 (213 rushs : plans du salon du 23/12, un avant/après, plans DJI du 16/09).
 Gabarit repris du compte : voir `docs/instagram-analyse.md`.
 
@@ -11,10 +11,13 @@ Gabarit repris du compte : voir `docs/instagram-analyse.md`.
 | `03-soin` | 20 s | Vapeur, shampoing, masque, massage, parfum | PLANS OCTOBRE 26, 9:16 |
 | `04-coupe` | 18,5 s | Tondeuse, ciseaux, coiffage, résultat, sourire | PLANS SALON 23/12 |
 | `05-barbe` | 14 s | Taille de barbe, 6 plans, sans texte ni logo | PLANS OCTOBRE 26, 9:16 |
+| `06-barbe-enseigne` | 14 s | Autre client, barbe, fin sur l'enseigne lumineuse | PLANS SALON 23/12 |
+| `07-coupe-un-client` | 14 s | Coupe et coiffage, barbier tatoué | PLANS SALON 23/12 |
 
-Le 05 reprend le rythme d'un réel de John Barber (14/08/2026, instagram.com/p/DcA41U8O7UO) :
-mêmes durées de plans à 0,05 s près, client allongé, gestes en gros plan, le client qui se touche
-la barbe à la fin. Images tournées à Sainte-Anne uniquement. Il est muet.
+Les 05, 06 et 07 reprennent le rythme d'un réel de John Barber (14/08/2026, instagram.com/p/DcA41U8O7UO) :
+mêmes durées de plans, gestes en gros plan, ni texte ni logo. Images de Sainte-Anne uniquement.
+Ils sont muets ; les fichiers `-musique-maquette` portent l'audio de John Barber, pour montrer
+à Lucas seulement, pas pour publier.
 
 Son des 01 à 04 : l'ambiance d'origine des rushs, baissée. Pas de musique : elle se choisit dans
 Instagram au moment de publier. Les plans tombent sur des demi-secondes pour s'y caler.

@@ -1,0 +1,55 @@
+{
+ "titre": "Une coupe, un seul client, sans texte (rythme John Barber)",
+ "fps": 30,
+ "plans": [
+  {
+   "src": "PLANS_SALON/23-12/IMG_0113.MOV",
+   "in": 1.0,
+   "dur": 2.0,
+   "mute": true,
+   "grade": "colorbalance=rm=-0.05:gm=0.03:bm=0.01,eq=contrast=1.04:saturation=0.86,unsharp=5:5:0.4:5:5:0"
+  },
+  {
+   "src": "PLANS_SALON/23-12/IMG_0115.MOV",
+   "in": 2.4,
+   "dur": 2.3333,
+   "mute": true,
+   "grade": "colorbalance=rm=-0.05:gm=0.03:bm=0.01,eq=contrast=1.04:saturation=0.86,unsharp=5:5:0.4:5:5:0",
+   "zoom": 1.15,
+   "cx": 0.6,
+   "cy": 0.6
+  },
+  {
+   "src": "PLANS_SALON/23-12/IMG_0119.MOV",
+   "in": 0.2,
+   "dur": 2.4333,
+   "mute": true,
+   "grade": "colorbalance=rm=-0.05:gm=0.03:bm=0.01,eq=contrast=1.04:saturation=0.86,unsharp=5:5:0.4:5:5:0"
+  },
+  {
+   "src": "PLANS_SALON/23-12/IMG_0120.MOV",
+   "in": 1.7,
+   "dur": 2.2333,
+   "mute": true,
+   "grade": "colorbalance=rm=-0.05:gm=0.03:bm=0.01,eq=contrast=1.04:saturation=0.86,unsharp=5:5:0.4:5:5:0"
+  },
+  {
+   "src": "PLANS_SALON/23-12/IMG_0117.MOV",
+   "in": 1.0,
+   "dur": 1.8,
+   "mute": true,
+   "grade": "colorbalance=rm=-0.05:gm=0.03:bm=0.01,eq=contrast=1.04:saturation=0.86,unsharp=5:5:0.4:5:5:0",
+   "zoom": 1.4,
+   "cx": 0.5,
+   "cy": 0.6
+  },
+  {
+   "src": "PLANS_SALON/23-12/IMG_0117.MOV",
+   "in": 10.2,
+   "dur": 3.0667,
+   "mute": true,
+   "grade": "colorbalance=rm=-0.05:gm=0.03:bm=0.01,eq=contrast=1.04:saturation=0.86,unsharp=5:5:0.4:5:5:0"
+  }
+ ],
+ "texts": []
+}

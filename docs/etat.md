@@ -12,10 +12,11 @@ Landing du salon (index.html, scrollcraft), version v6. Direction de marque : `b
 - 26/12 : Robin demande de refaire le deuxième (John Barber) dans le même style → essai `05-barbe`.
 - 26/12 : Robin demande de mettre l'audio du réel de John Barber sur le 05 → `05-barbe-musique-maquette.mp4`,
   pour montrer à Lucas seulement. Pour publier : version muette + titre ajouté dans Instagram (droits d'auteur).
+- 26/12 : Robin demande la même chose avec d'autres rushs → `06-barbe-enseigne` et `07-coupe-un-client`.
 - Lucas est le gérant du salon : c'est à lui que Robin montre les essais.
 
 ## En attente de Robin
-- Son avis sur les cinq essais, puis le retour de Lucas.
+- Son avis sur les sept essais, puis le retour de Lucas.
 - Garder les codes du compte Instagram (emojis, « ! ») ou le ton sobre du site : non tranché.
 - Musique : à choisir dans Instagram, ou piste originale à générer (accord de Robin nécessaire, ça consomme des crédits).
 - Rien n'est publié ni envoyé à Lucas.
