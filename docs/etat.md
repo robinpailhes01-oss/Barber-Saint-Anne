@@ -10,6 +10,8 @@ Landing du salon (index.html, scrollcraft), version v6. Direction de marque : `b
 - Trois réels de concurrents de taille comparable remis à Robin le 26/12 : Calm (DdrSqJqBcGZ),
   John Barber (DcA41U8O7UO), Prestige Barber (DhBGv50hINR).
 - 26/12 : Robin demande de refaire le deuxième (John Barber) dans le même style → essai `05-barbe`.
+- 26/12 : Robin demande de mettre l'audio du réel de John Barber sur le 05 → `05-barbe-musique-maquette.mp4`,
+  pour montrer à Lucas seulement. Pour publier : version muette + titre ajouté dans Instagram (droits d'auteur).
 - Lucas est le gérant du salon : c'est à lui que Robin montre les essais.
 
 ## En attente de Robin
