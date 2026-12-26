@@ -1,6 +1,6 @@
 # Réels Instagram — essais de montage
 
-Quatre essais montés le 24 décembre 2026 à partir du dossier Drive « À MONTER » du salon
+Quatre essais montés le 24 décembre 2026, un cinquième le 26, à partir du dossier Drive « À MONTER » du salon
 (213 rushs : plans du salon du 23/12, un avant/après, plans DJI du 16/09).
 Gabarit repris du compte : voir `docs/instagram-analyse.md`.
 
@@ -10,8 +10,13 @@ Gabarit repris du compte : voir `docs/instagram-analyse.md`.
 | `02-ambiance` | 18 s | Enseigne, cape, fauteuil, tondeuses, sirops, boisson, salon | PLANS OCTOBRE 26, 9:16 |
 | `03-soin` | 20 s | Vapeur, shampoing, masque, massage, parfum | PLANS OCTOBRE 26, 9:16 |
 | `04-coupe` | 18,5 s | Tondeuse, ciseaux, coiffage, résultat, sourire | PLANS SALON 23/12 |
+| `05-barbe` | 14 s | Taille de barbe, 6 plans, sans texte ni logo | PLANS OCTOBRE 26, 9:16 |
 
-Son : l'ambiance d'origine des rushs, baissée. Pas de musique : elle se choisit dans
+Le 05 reprend le rythme d'un réel de John Barber (14/08/2026, instagram.com/p/DcA41U8O7UO) :
+mêmes durées de plans à 0,05 s près, client allongé, gestes en gros plan, le client qui se touche
+la barbe à la fin. Images tournées à Sainte-Anne uniquement. Il est muet.
+
+Son des 01 à 04 : l'ambiance d'origine des rushs, baissée. Pas de musique : elle se choisit dans
 Instagram au moment de publier. Les plans tombent sur des demi-secondes pour s'y caler.
 
 ## Refaire ou modifier un montage
@@ -43,3 +48,7 @@ retélécharger les rushs du Drive dans un dossier.
 **04** — Style et précision, du premier coup de tondeuse à la dernière retouche ✂️
 📍 Montpellier, quartier Sainte-Anne · 📅 Réservez votre créneau sur Planity (lien en bio)
 #sainteannebarber #montpellier #barbershop #barbermontpellier
+
+**05** — S'installer, fermer les yeux, laisser faire. La barbe retrouve sa ligne 💈
+📍 10 rue Ranchin, Montpellier · 📅 Réservez votre moment sur Planity (lien en bio)
+#sainteannebarber #montpellier #barbershop #barbiermontpellier

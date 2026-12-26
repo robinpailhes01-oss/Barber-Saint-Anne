@@ -1,0 +1,49 @@
+{
+ "titre": "Barbe, sans texte (rythme du réel John Barber du 14 août 2026)",
+ "fps": 25,
+ "plans": [
+  {
+   "src": "PLANS_OCTOBRE_26/FORMAT_9_16/DJI_20260916161350_0475_D.MP4",
+   "in": 2.2,
+   "dur": 2.0,
+   "mute": true,
+   "grade": "eq=contrast=1.06:saturation=0.9,unsharp=5:5:0.5:5:5:0"
+  },
+  {
+   "src": "PLANS_OCTOBRE_26/FORMAT_9_16/DJI_20260916161350_0475_D.MP4",
+   "in": 8.0,
+   "dur": 2.32,
+   "mute": true,
+   "grade": "curves=all=0/0 0.18/0.09 0.5/0.48 1/1,colorbalance=bs=-0.05:bm=-0.05:rm=0.03,eq=contrast=1.05:saturation=0.9,unsharp=5:5:0.5:5:5:0"
+  },
+  {
+   "src": "PLANS_OCTOBRE_26/FORMAT_9_16/DJI_20260916161314_0474_D.MP4",
+   "in": 1.6,
+   "dur": 2.44,
+   "mute": true,
+   "grade": "colorbalance=rm=-0.05:gm=0.05:bm=-0.02:gh=0.02,eq=contrast=1.04:saturation=0.82,unsharp=5:5:0.5:5:5:0"
+  },
+  {
+   "src": "PLANS_OCTOBRE_26/FORMAT_9_16/DJI_20260916161236_0473_D.MP4",
+   "in": 23.2,
+   "dur": 2.24,
+   "mute": true,
+   "grade": "curves=all=0/0 0.18/0.09 0.5/0.48 1/1,colorbalance=bs=-0.05:bm=-0.05:rm=0.03,eq=contrast=1.05:saturation=0.9,unsharp=5:5:0.5:5:5:0"
+  },
+  {
+   "src": "PLANS_OCTOBRE_26/FORMAT_9_16/DJI_20260916161236_0473_D.MP4",
+   "in": 9.9,
+   "dur": 1.8,
+   "mute": true,
+   "grade": "eq=contrast=1.06:saturation=0.9,unsharp=5:5:0.5:5:5:0"
+  },
+  {
+   "src": "PLANS_OCTOBRE_26/FORMAT_9_16/DJI_20260916162242_0482_D.MP4",
+   "in": 38.3,
+   "dur": 3.08,
+   "mute": true,
+   "grade": "colorbalance=rm=-0.05:gm=0.05:bm=-0.02:gh=0.02,eq=contrast=1.04:saturation=0.82,unsharp=5:5:0.5:5:5:0"
+  }
+ ],
+ "texts": []
+}
